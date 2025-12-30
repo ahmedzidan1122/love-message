@@ -3,7 +3,7 @@
 
 const CONFIG = {
     // Partner's name (will be used throughout the website)
-    partnerName: "مـرام",
+    partnerName: "مـروم",
     
     // Your name (optional, for signature)
     yourName: "احـمـد",
